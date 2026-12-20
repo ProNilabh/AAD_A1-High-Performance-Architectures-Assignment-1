@@ -1,0 +1,24 @@
+initialize_cuda: CUDA code running on a NVIDIA GeForce GTX 1650 (device 0, CUDA 13.5.0)
+inputs/deti_4_2_37_original.pdf: pdf file, 1 SHA1 chunk per attempt, 524288 threads per launch, 2^12 values of x per thread
+  [    0.8 s] hit number 1: x = 495931786, 32 trailing zero bits (the best so far)
+  [    3.6 s] hit number 2: x = 9462795763, 33 trailing zero bits (the best so far)
+  [    6.5 s] hit number 5: x = 17198507668, 34 trailing zero bits (the best so far)
+  [    7.9 s] hit number 7: x = 22503991633, 36 trailing zero bits (the best so far)
+  [   25.3 s] hit number 21: x = 73110065772, 37 trailing zero bits (the best so far)
+  [   29.7 s] hit number 24: x = 86285992294, 38 trailing zero bits (the best so far)
+  [   30.5 s] 42 of 512 launches done, 26 hits
+  [   45.2 s] hit number 40: x = 132675241049, 39 trailing zero bits (the best so far)
+  [   60.8 s] 83 of 512 launches done, 48 hits
+  [   91.3 s] 124 of 512 launches done, 71 hits
+  [  121.4 s] 164 of 512 launches done, 91 hits
+  [  151.5 s] 204 of 512 launches done, 109 hits
+  [  181.7 s] 244 of 512 launches done, 127 hits
+  [  212.0 s] 284 of 512 launches done, 149 hits
+  [  242.4 s] 324 of 512 launches done, 167 hits
+  [  272.8 s] 364 of 512 launches done, 183 hits
+  [  303.3 s] 404 of 512 launches done, 207 hits
+  [  333.7 s] 444 of 512 launches done, 221 hits
+  [  364.2 s] 484 of 512 launches done, 237 hits
+searched 1099511627776 values of x (2^40.00) in 385.48 s (2852.35 million chunk updates per second): 246 hits with at least 32 zero bits, 256.0 expected
+best: x = 132675241049, 39 trailing zero bits
+efc8acaee6916af72b0875ca88eed38000000000  outputs/deti_4_2_37_best.pdf

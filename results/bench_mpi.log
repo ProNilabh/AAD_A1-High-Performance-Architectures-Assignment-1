@@ -1,0 +1,2 @@
+bench mpi avx2    ppm processes=4 chunks/attempt=1  564 blocks, 60.29 s: 9462349824 chunk updates (156.95 million per second, 9.417e+09 per minute)
+bench mpi avx2    ppm processes=8 chunks/attempt=1  688 blocks, 60.38 s: 11542724608 chunk updates (191.18 million per second, 1.147e+10 per minute)

@@ -1,0 +1,19 @@
+server: inputs/aad_image.ppm (ppm file), listening on port 5599
+server: client 127.0.0.1:56314 connected
+server: client 127.0.0.1:56330 connected
+server: client 127.0.0.1:56336 connected
+server: client 127.0.0.1:56340 connected
+server: client 127.0.0.1:56346 connected
+server: client 127.0.0.1:56354 connected
+server: client 127.0.0.1:56368 connected
+server: client 127.0.0.1:56380 connected
+server: client 127.0.0.1:56314 found x = 9073174924 in block 540, hash 0d7995ca8660cfd58ac1f1370973181300000000
+server: client 127.0.0.1:56314 done (78 blocks)
+server: client 127.0.0.1:56380 done (71 blocks)
+server: client 127.0.0.1:56330 done (66 blocks)
+server: client 127.0.0.1:56354 done (71 blocks)
+server: client 127.0.0.1:56346 done (59 blocks)
+server: client 127.0.0.1:56340 done (66 blocks)
+server: client 127.0.0.1:56336 done (66 blocks)
+server: client 127.0.0.1:56368 done (71 blocks)
+server: finished after 79.3 s (548 blocks given)

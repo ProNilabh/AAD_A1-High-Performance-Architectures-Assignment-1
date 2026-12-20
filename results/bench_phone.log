@@ -1,0 +1,5 @@
+phone: Samsung Galaxy S24
+device: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 (10 logical processors)
+bench wasm scalar  pdf threads=1 chunks/attempt=1  30 blocks, 61.26 s: 503316480 chunk updates (8.22 million per second, 4.930e+8 per minute)
+bench wasm simd    pdf threads=1 chunks/attempt=1  45 blocks, 61.94 s: 754974720 chunk updates (12.19 million per second, 7.314e+8 per minute)
+hit for x = 495931786 after 30 blocks, 56.66 s, 8.88 million chunk updates per second

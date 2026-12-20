@@ -1,0 +1,2 @@
+bench wasm scalar  ppm threads=1 chunks/attempt=1  26 blocks, 60.23 s: 436207616 chunk updates (7.24 million per second, 4.345e+8 per minute)
+bench wasm simd    ppm threads=1 chunks/attempt=1  99 blocks, 60.02 s: 1660944384 chunk updates (27.67 million per second, 1.660e+9 per minute)

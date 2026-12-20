@@ -1,0 +1,11 @@
+*.mkv
+*.mp4
+*.o
+*.cubin
+*.wasm
+aad_a1
+aad_a1_test
+aad_a1_cuda
+aad_a1_mpi
+aad_a1_opencl
+parse_png

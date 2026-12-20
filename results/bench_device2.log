@@ -1,0 +1,8 @@
+Model name:                           11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz
+bench scalar  ppm threads=1 chunks/attempt=1  41 blocks, 60.90 s: 687865856 chunk updates (11.29 million per second, 6.777e+08 per minute)
+bench avx     ppm threads=1 chunks/attempt=1  105 blocks, 60.07 s: 1761607680 chunk updates (29.33 million per second, 1.76e+09 per minute)
+bench avx2    ppm threads=1 chunks/attempt=1  199 blocks, 60.23 s: 3338665984 chunk updates (55.43 million per second, 3.326e+09 per minute)
+bench avx512  ppm threads=1 chunks/attempt=1  510 blocks, 60.08 s: 8556380160 chunk updates (142.42 million per second, 8.545e+09 per minute)
+bench shani   ppm threads=1 chunks/attempt=1  60 blocks, 61.04 s: 1006632960 chunk updates (16.49 million per second, 9.895e+08 per minute)
+bench avx2    ppm threads=8 chunks/attempt=1  591 blocks, 60.64 s: 9915334656 chunk updates (163.51 million per second, 9.81e+09 per minute)
+bench avx512  ppm threads=8 chunks/attempt=1  1442 blocks, 60.25 s: 24192745472 chunk updates (401.52 million per second, 2.409e+10 per minute)

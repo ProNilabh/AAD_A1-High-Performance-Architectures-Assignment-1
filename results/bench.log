@@ -1,0 +1,6 @@
+bench scalar  ppm threads=1 chunks/attempt=1  24 blocks, 60.50 s: 402653184 chunk updates (6.66 million per second, 3.993e+08 per minute)
+bench avx     ppm threads=1 chunks/attempt=1  49 blocks, 60.49 s: 822083584 chunk updates (13.59 million per second, 8.155e+08 per minute)
+bench avx2    ppm threads=1 chunks/attempt=1  118 blocks, 60.28 s: 1979711488 chunk updates (32.84 million per second, 1.971e+09 per minute)
+bench avx2    ppm threads=4 chunks/attempt=1  363 blocks, 60.53 s: 6090129408 chunk updates (100.61 million per second, 6.037e+09 per minute)
+bench avx2    ppm threads=4 chunks/attempt=1  393 blocks, 60.57 s: 6593445888 chunk updates (108.85 million per second, 6.531e+09 per minute)
+bench avx2    ppm threads=8 chunks/attempt=1  616 blocks, 60.58 s: 10334765056 chunk updates (170.60 million per second, 1.024e+10 per minute)

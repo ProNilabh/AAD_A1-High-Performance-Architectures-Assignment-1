@@ -1,0 +1,5 @@
+client: ppm file received (920175 bytes), engine avx2, 4 threads
+client: ppm file received (920175 bytes), engine avx2, 4 threads
+client: 276 blocks in 61.3 s (75.55 million chunk updates per second) --- found a hit!
+client: x = 9073174924
+client: 272 blocks in 58.0 s (78.66 million chunk updates per second)

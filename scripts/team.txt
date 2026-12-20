@@ -1,0 +1,6 @@
+# One line per student:  name ; student number ; percentage of the time spent on this assignment
+Nilabh Pandey ; 142032 ; 50
+Sparsh Sopory ; 142035 ; 50
+#
+# Statement about the use of AI (required by the assignment)
+ai: The search design, C and CUDA implementation, MPI program, WebAssembly module, OpenCL program, test and verification scripts and this presentation were produced by the student group with assistance from Claude. LLM Chatbot was used for debugging and error correction. We installed the tools (WSL 2, gcc, CUDA 13.5, OpenMPI, clang, node, PoCL), built the programs, made the movie, ran all the tests, searches and measurements shown here on our own laptops and phone, and checked the results.

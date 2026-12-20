@@ -1,0 +1,71 @@
+mkdir -p outputs
+./aad_a1 search avx2 inputs/deti_4_2_37_original.pdf outputs/deti_4_2_37_aad.pdf
+inputs/deti_4_2_37_original.pdf: pdf file, 8622 bytes after the insertion, 1 SHA1 chunk per attempt, engine avx2, 1 thread
+hit for x = 495931786 (0x001d8f518a) after 30 blocks, 8.84 s, 56.91 million chunk updates per second
+b52f632101edaad598796913d4392d9f00000000  outputs/deti_4_2_37_aad.pdf  (32 trailing zero bits)
+./aad_a1 search avx2 inputs/example_frame_001_original.png outputs/example_frame_001_aad.png
+inputs/example_frame_001_original.png: png file, 32296 bytes after the insertion, 1 SHA1 chunk per attempt, engine avx2, 1 thread
+  [  10.3 s] 34 blocks done, 55.6 million chunk updates per second
+  [  20.3 s] 66 blocks done, 54.7 million chunk updates per second
+  [  30.5 s] 100 blocks done, 55.0 million chunk updates per second
+  [  40.6 s] 132 blocks done, 54.6 million chunk updates per second
+hit for x = 2377835717 (0x008dbae4c5) after 142 blocks, 43.78 s, 54.42 million chunk updates per second
+d23b7f5b51d8cec4f4eac1e73dab529e00000000  outputs/example_frame_001_aad.png  (33 trailing zero bits)
+./aad_a1 search avx2 inputs/aad_image.ppm outputs/aad_image_aad.ppm
+inputs/aad_image.ppm: ppm file, 920175 bytes after the insertion, 1 SHA1 chunk per attempt, engine avx2, 1 thread
+  [  10.2 s] 35 blocks done, 57.8 million chunk updates per second
+  [  20.3 s] 68 blocks done, 56.3 million chunk updates per second
+  [  30.3 s] 102 blocks done, 56.4 million chunk updates per second
+  [  40.4 s] 133 blocks done, 55.2 million chunk updates per second
+  [  50.5 s] 166 blocks done, 55.2 million chunk updates per second
+  [  60.6 s] 197 blocks done, 54.5 million chunk updates per second
+  [  70.7 s] 229 blocks done, 54.3 million chunk updates per second
+  [  81.0 s] 263 blocks done, 54.5 million chunk updates per second
+  [  91.3 s] 297 blocks done, 54.6 million chunk updates per second
+  [ 101.6 s] 331 blocks done, 54.7 million chunk updates per second
+  [ 111.7 s] 365 blocks done, 54.8 million chunk updates per second
+  [ 121.7 s] 399 blocks done, 55.0 million chunk updates per second
+  [ 131.8 s] 432 blocks done, 55.0 million chunk updates per second
+  [ 141.9 s] 466 blocks done, 55.1 million chunk updates per second
+  [ 152.2 s] 500 blocks done, 55.1 million chunk updates per second
+  [ 162.4 s] 534 blocks done, 55.2 million chunk updates per second
+hit for x = 9073174924 (0x021ccda98c) after 541 blocks, 164.85 s, 55.06 million chunk updates per second
+0d7995ca8660cfd58ac1f1370973181300000000  outputs/aad_image_aad.ppm  (32 trailing zero bits)
+./aad_a1 search avx2 inputs/aad_image.jpg outputs/aad_image_aad.jpg
+inputs/aad_image.jpg: jpg file, 71642 bytes after the insertion, 1 SHA1 chunk per attempt, engine avx2, 1 thread
+  [  10.0 s] 34 blocks done, 56.9 million chunk updates per second
+  [  20.1 s] 65 blocks done, 54.1 million chunk updates per second
+  [  30.2 s] 97 blocks done, 53.9 million chunk updates per second
+  [  40.3 s] 131 blocks done, 54.6 million chunk updates per second
+  [  50.5 s] 163 blocks done, 54.1 million chunk updates per second
+  [  60.8 s] 198 blocks done, 54.7 million chunk updates per second
+  [  70.8 s] 232 blocks done, 55.0 million chunk updates per second
+hit for x = 4154744327 (0x00f7a45e07) after 248 blocks, 75.93 s, 54.79 million chunk updates per second
+b2508b1398bd241a0644b35b16d0318b00000000  outputs/aad_image_aad.jpg  (32 trailing zero bits)
+./aad_a1 check outputs/*
+b2508b1398bd241a0644b35b16d0318b00000000  OK    (32 trailing zero bits)  outputs/aad_image_aad.jpg
+0d7995ca8660cfd58ac1f1370973181300000000  OK    (32 trailing zero bits)  outputs/aad_image_aad.ppm
+b52f632101edaad598796913d4392d9f00000000  OK    (32 trailing zero bits)  outputs/deti_4_2_37_aad.pdf
+d23b7f5b51d8cec4f4eac1e73dab529e00000000  OK    (33 trailing zero bits)  outputs/example_frame_001_aad.png
+python3 scripts/verify_outputs.py
+OK   deti_4_2_37_aad.pdf                b52f632101edaad598796913d4392d9f00000000
+OK   example_frame_001_aad.png          d23b7f5b51d8cec4f4eac1e73dab529e00000000
+OK   aad_image_aad.ppm                  0d7995ca8660cfd58ac1f1370973181300000000
+OK   aad_image_aad.jpg                  b2508b1398bd241a0644b35b16d0318b00000000
+     PDF comment: %@@NX^TLJ
+OK   pdf: only a comment was added      8612 -> 8622 bytes
+OK   pdf: pdftotext output identical    184 bytes of text
+OK   pdf: pdfinfo                       1 page(s), no errors
+OK   png: chunks                        IHDR PLTE IDAT tEXt IEND
+     tEXt: AAD|AAD-2026-A1-SHA1-AAD-2026-A1-SHA1@BF[UYFE
+OK   png: same pixels (PIL)             (195, 195), text={'AAD': 'AAD-2026-A1-SHA1-AAD-2026-A1-SHA1@BF[UYFE'}
+OK   png: ImageMagick can read it       494ec8dd6fcd5252dfc2ea1959e34de569fe0e4e4c9cea9d20ab79756e9d87af
+OK   ppm: same size and header          920175 bytes
+OK   ppm: only the LSB of the last 40 bytes 20 bytes differ (offsets [920136, 920138, 920139]...)
+OK   ppm: PIL can read it               (639, 480)
+OK   jpg: same decoded pixels           (639, 480)
+OK   jpg: COM segment just before EOI   comment='AAD-2026-A1-SHA1-AAD-2026-A1-SHA1-AAD-2026-A1-SHA@C[ZHWPG'
+OK   jpg: ffmpeg decodes without errors no errors
+OK   jpg: ImageMagick can read it       1efd533e5325bbe430fd05e2f3f57624f93a581e190d16234114f33263140a41
+
+ALL OK
